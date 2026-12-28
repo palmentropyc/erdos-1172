@@ -1,0 +1,77 @@
+theorem T1172.erdos_1172.{u} (h : T1172.GCH)
+  (BHT :
+    T1172.Arrow (DFunLike.coe Ordinal.omega (OfNat.ofNat 2))
+      (HAdd.hAdd (HPow.hPow (DFunLike.coe Ordinal.omega (OfNat.ofNat 1)) (HAdd.hAdd Ordinal.omega0 (OfNat.ofNat 2)))
+        (OfNat.ofNat 1)) (HAdd.hAdd (DFunLike.coe Ordinal.omega (OfNat.ofNat 1)) (OfNat.ofNat 2))) :
+  And
+    (T1172.Arrow (DFunLike.coe Ordinal.omega (OfNat.ofNat 3)) (DFunLike.coe Ordinal.omega (OfNat.ofNat 2))
+      (HAdd.hAdd (DFunLike.coe Ordinal.omega (OfNat.ofNat 1)) (OfNat.ofNat 2)))
+    (And
+      (T1172.Arrow (DFunLike.coe Ordinal.omega (OfNat.ofNat 3))
+        (HAdd.hAdd (DFunLike.coe Ordinal.omega (OfNat.ofNat 2)) (DFunLike.coe Ordinal.omega (OfNat.ofNat 1)))
+        (HAdd.hAdd (DFunLike.coe Ordinal.omega (OfNat.ofNat 2)) Ordinal.omega0))
+      (And
+        (T1172.Arrow (DFunLike.coe Ordinal.omega (OfNat.ofNat 2))
+          (HAdd.hAdd (HPow.hPow (DFunLike.coe Ordinal.omega (OfNat.ofNat 1)) (HAdd.hAdd Ordinal.omega0 (OfNat.ofNat 2)))
+            (OfNat.ofNat 2)) (HAdd.hAdd (DFunLike.coe Ordinal.omega (OfNat.ofNat 1)) (OfNat.ofNat 2)))
+        (Not
+          (forall (ξ : Ordinal),
+          LT.lt ξ (DFunLike.coe Ordinal.omega (OfNat.ofNat 2)) → T1172.Arrow
+            (DFunLike.coe Ordinal.omega (OfNat.ofNat 2)) ξ ξ)))) :=
+  _
+
+def T1172.Arrow.{u} (α β γ : Ordinal) : Prop :=
+  forall (r : Ordinal.ToType α → Ordinal.ToType α → Prop),
+  Or
+    (Exists
+      (fun (H : Set (Ordinal.ToType α)) =>
+      And
+        (Eq
+          (Ordinal.type
+            (fun (x1._@.T1172.Basic.3321497987._hygCtx._hyg.40 x2._@.T1172.Basic.3321497987._hygCtx._hyg.40 :
+                Set.Elem H) =>
+            LT.lt x1._@.T1172.Basic.3321497987._hygCtx._hyg.40 x2._@.T1172.Basic.3321497987._hygCtx._hyg.40)) β)
+        (forall (a : Ordinal.ToType α) (a._@._internal._hyg.0 : Membership.mem H a) (b : Ordinal.ToType α),
+        Membership.mem H b → LT.lt a b → r a b)))
+    (Exists
+      (fun (H : Set (Ordinal.ToType α)) =>
+      And
+        (Eq
+          (Ordinal.type
+            (fun (x1._@.T1172.Basic.3321497987._hygCtx._hyg.40 x2._@.T1172.Basic.3321497987._hygCtx._hyg.40 :
+                Set.Elem H) =>
+            LT.lt x1._@.T1172.Basic.3321497987._hygCtx._hyg.40 x2._@.T1172.Basic.3321497987._hygCtx._hyg.40)) γ)
+        (forall (a : Ordinal.ToType α) (a._@._internal._hyg.0 : Membership.mem H a) (b : Ordinal.ToType α),
+        Membership.mem H b → LT.lt a b → Not (r a b))))
+
+def T1172.GCH.{u} :
+  Prop :=
+  forall (c : Cardinal), LE.le Cardinal.aleph0 c → Eq (HPow.hPow (OfNat.ofNat 2) c) (Order.succ c)
+
+theorem T1172.bht.{u} :
+  forall {κ : Cardinal},
+  Cardinal.IsRegular κ → LT.lt Cardinal.aleph0 κ → (forall (σ : Cardinal),
+    LT.lt σ κ → LE.le (HPow.hPow κ σ) κ) →
+  Eq (HPow.hPow (OfNat.ofNat 2) κ) (Order.succ κ) → LE.le
+      (HPow.hPow (Cardinal.ord κ) (HAdd.hAdd Ordinal.omega0 (OfNat.ofNat 2))) (Cardinal.ord (Order.succ κ)) →
+  T1172.Arrow (Cardinal.ord (Order.succ κ)) (HPow.hPow (Cardinal.ord κ) (HAdd.hAdd Ordinal.omega0 (OfNat.ofNat 2)))
+    (HAdd.hAdd (Cardinal.ord κ) (OfNat.ofNat 2)) :=
+  _
+
+theorem T1172.part3_gch.{u} (h0 :
+    Eq (HPow.hPow (OfNat.ofNat 2) Cardinal.aleph0) (DFunLike.coe Cardinal.aleph (OfNat.ofNat 1)))
+  (h1 :
+    Eq (HPow.hPow (OfNat.ofNat 2) (DFunLike.coe Cardinal.aleph (OfNat.ofNat 1)))
+      (DFunLike.coe Cardinal.aleph (OfNat.ofNat 2))) :
+  T1172.Arrow (DFunLike.coe Ordinal.omega (OfNat.ofNat 2))
+    (HAdd.hAdd (HPow.hPow (DFunLike.coe Ordinal.omega (OfNat.ofNat 1)) (HAdd.hAdd Ordinal.omega0 (OfNat.ofNat 2)))
+      (OfNat.ofNat 2)) (HAdd.hAdd (DFunLike.coe Ordinal.omega (OfNat.ofNat 1)) (OfNat.ofNat 2)) :=
+  _
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 10339 declarations with no errors

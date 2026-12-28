@@ -1,0 +1,46 @@
+✔ [1034/1046] Built T1172.Basic (1.2s)
+✔ [1035/1046] Built T1172.Words (1.4s)
+✔ [1036/1046] Built T1172.Main (1.4s)
+ℹ [1037/1046] Built T1172.Parts (1.0s)
+info: T1172/Parts.lean:237:0: 'T1172.part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/Parts.lean:238:0: 'T1172.part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/Parts.lean:239:0: 'T1172.part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/Parts.lean:240:0: 'T1172.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1038/1046] Built T1172.Neg (1.5s)
+info: T1172/Neg.lean:486:0: 'T1172.theoremC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/Neg.lean:487:0: 'T1172.not_arrow_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/Neg.lean:488:0: 'T1172.part5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/Neg.lean:489:0: 'T1172.part5_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1039/1046] Built T1172.Statement (784ms)
+info: T1172/Statement.lean:56:0: 'T1172.erdos_1172' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/Statement.lean:57:0: 'T1172.part2_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/Statement.lean:58:0: 'T1172.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/Statement.lean:59:0: 'T1172.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1040/1046] Built T1172.BHT.Thin (1.0s)
+⚠ [1041/1046] Built T1172.BHT.Node (903ms)
+warning: T1172/BHT/Node.lean:159:0: automatically included section variable(s) unused in theorem `T1172.ro_leaf`:
+  [LinearOrder W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: T1172/BHT/Node.lean:192:0: automatically included section variable(s) unused in theorem `T1172.tops_sub`:
+  [LinearOrder W]
+  [LinearOrder K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder W] [LinearOrder K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [1042/1046] Built T1172.BHT.Step (1.4s)
+ℹ [1043/1046] Built T1172.BHT.Final (1.2s)
+info: T1172/BHT/Final.lean:503:0: 'T1172.bht' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/BHT/Final.lean:504:0: 'T1172.part3_gch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1044/1046] Built T1172.FormalConjectures (783ms)
+info: T1172/FormalConjectures.lean:88:0: 'T1172.FC.iff_arrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/FormalConjectures.lean:89:0: 'T1172.FC.part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/FormalConjectures.lean:90:0: 'T1172.FC.part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/FormalConjectures.lean:91:0: 'T1172.FC.part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/FormalConjectures.lean:92:0: 'T1172.FC.part3_of_BHT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: T1172/FormalConjectures.lean:93:0: 'T1172.FC.part5' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1045/1046] Built T1172 (645ms)
+Build completed successfully (1046 jobs).

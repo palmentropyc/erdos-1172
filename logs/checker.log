@@ -1,0 +1,11 @@
+leanchecker T1172.Basic: ok
+leanchecker T1172.Main: ok
+leanchecker T1172.Parts: ok
+leanchecker T1172.Words: ok
+leanchecker T1172.Neg: ok
+leanchecker T1172.Statement: ok
+leanchecker T1172.BHT.Thin: ok
+leanchecker T1172.BHT.Node: ok
+leanchecker T1172.BHT.Step: ok
+leanchecker T1172.BHT.Final: ok
+leanchecker T1172.FormalConjectures: ok
