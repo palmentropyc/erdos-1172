@@ -40,7 +40,9 @@ All statements of sections 2 to 5 are proved below and are also checked in Lean 
 
 **The original question behind part 1 is different, and we know of no answer to it.** Baumgartner, Hajnal and
 Todorčević (1993, page 2) ask whether GCH implies ω₃ → (ω₂+2)²_ω, with infinitely many colours. The printed part 1 is
-another, much weaker relation. Nothing here answers the 1993 question.
+another, much weaker relation. Nothing here answers the 1993 question. The relations of parts 2 and 3,
+ω₃ → (ω₂+ω₁, ω₂+ω)² and ω₂ → (ω₁^{ω+2}+2, ω₁+2)², are on the same page of the 1993 paper, in its list of
+relations of which it was not known whether they follow from GCH.
 
 ## 1. Notation
 
